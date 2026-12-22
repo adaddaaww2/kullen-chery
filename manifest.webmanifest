@@ -1,0 +1,17 @@
+{
+  "name": "Kullen and Chery Electronics",
+  "short_name": "K&C Studio",
+  "description": "Mobile recording studio: pro auto-tune, 24 effects, underground vocal presets.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0e0c0c",
+  "theme_color": "#e0182f",
+  "categories": ["music", "entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
